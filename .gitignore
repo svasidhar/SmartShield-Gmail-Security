@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+
+# Python compiler cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Development tools configurations
+.idea/
+.vscode/
+.gemini/
+antigravity-ide/
+*.log

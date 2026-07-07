@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "SmartShield AI",
+  "version": "1.0",
+  "description": "AI-Powered Security Dashboard for Gmail. Detects spam, phishing, suspicious links, spoofed senders, and malicious attachments.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+      "css": [
+        "styles/panel.css"
+      ],
+      "js": [
+        "ui.js",
+        "gmail.js",
+        "api.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
